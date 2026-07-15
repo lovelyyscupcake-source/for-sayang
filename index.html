@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>To My Sayang</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(#ffd6e7,#fff);display:flex;justify-content:center;align-items:center;height:100vh}
+.card{background:#fff;width:90%;max-width:420px;border-radius:24px;padding:24px;text-align:center;box-shadow:0 8px 25px rgba(255,105,180,.3)}
+.page{display:none}.page.active{display:block}
+button{background:#ff5b95;color:#fff;border:0;padding:12px 26px;border-radius:30px;font-size:17px}
+img{width:220px;border-radius:18px}
+</style></head><body>
+<div class='card'>
+<div class='page active'><h1>💌 To My Sayang</h1><p>Website kecil ini dibuat khusus buat kamu. 🤍</p><button onclick='next()'>Open</button></div>
+<div class='page'><h2>Hai Sayang</h2><p>Aku cuma mau bilang maaf kalau ada sikap atau kata-kata aku yang bikin kamu kecewa. Aku sayang sama kamu dan semoga semuanya baik-baik aja ya. 🤍</p><button onclick='next()'>Lanjut</button></div>
+<div class='page'><img src='foto1.jpg'><p>🤍</p><button onclick='next()'>Lanjut</button></div>
+<div class='page'><img src='foto2.jpg'><p>Peluk virtual buat sayang 🫂🤍<br>- Acel</p><button onclick="alert('Aku sayang sama kamu 🤍')">Selesai</button></div>
+</div>
+<script>
+let pages=document.querySelectorAll('.page'),i=0;
+function next(){pages[i].classList.remove('active');i++;if(i>=pages.length)i=pages.length-1;pages[i].classList.add('active');}
+</script></body></html>
